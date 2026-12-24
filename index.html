@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>自绘 PPT 动效练习</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<main>
+  <header><h1>自绘 PPT 动效练习</h1><span>SVG　/　16∶9</span></header>
+  <nav aria-label="选择动作">
+    <button data-mode="match">Magic Move</button>
+    <button data-mode="fade">Dissolve</button>
+    <button data-mode="right">Move In</button>
+    <button data-mode="zoom">Zoom</button>
+    <button data-mode="roll">按键滚数</button>
+  </nav>
+  <div class="row">
+    <div class="left">
+      <svg id="art" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="三条虚构纸带的长度对比"></svg>
+      <div class="controls">
+        <button id="play">播放</button><button id="reset">复位</button>
+        <label class="track"><input type="range" min="0" max="2000" step="1" value="0" id="clock" aria-label="定位到指定毫秒"></label>
+        <output id="time" for="clock">0 / 2000 ms</output>
+      </div>
+    </div>
+    <aside>
+      <div class="eyebrow" id="family"></div>
+      <h2 id="title"></h2>
+      <p id="prompt"></p>
+      <button id="copy">复制这条指令</button>
+      <hr>
+      <h3>试改纸带长度</h3>
+      <form id="inputs">
+        <div class="fields">
+          <label>A<input id="a" value="85.280" inputmode="decimal"></label>
+          <label>B<input id="b" value="62.400" inputmode="decimal"></label>
+          <label>C<input id="c" value="48.000" inputmode="decimal"></label>
+        </div>
+        <small>1 至 100 毫米，最多三位小数</small>
+        <div class="actions"><button>应用</button><button type="button" id="save">导出当前 SVG</button></div>
+      </form>
+      <p id="msg" role="status" aria-live="polite"></p>
+    </aside>
+  </div>
+  <footer>空格或 → 播放　　← 复位　　R 重播　　[ 和 ] 以 60 帧为基准逐帧查看</footer>
+  <noscript>请在支持 JavaScript 的浏览器中打开本地文件。</noscript>
+</main>
+<script src="src/motion.js"></script>
+<script src="src/draw.js"></script>
+<script src="src/controller.js"></script>
+</body>
+</html>
