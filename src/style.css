@@ -1,0 +1,36 @@
+*{box-sizing:border-box}
+body{margin:0;background:#141516;color:#f3f2ef;font:16px/1.6 system-ui,sans-serif}
+main{max-width:1510px;margin:0 auto;padding:3.3vh clamp(16px,4vw,70px) 24px}
+header,nav,.controls,.actions,.fields,.row{display:flex;align-items:center;gap:12px}
+header{justify-content:space-between;margin-bottom:24px}
+header span,footer,small,.eyebrow{color:#a2a5a6;font-size:14px}
+h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.025em}
+h1{font-size:clamp(24px,2.7vw,40px)}
+h2{font-size:24px;line-height:1.45;margin:5px 0 10px}
+h3{font-size:17px}
+nav{flex-wrap:wrap;margin-bottom:20px;gap:7px}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;background:#27292a;border:1px solid #404244;padding:8px 15px;border-radius:8px;font-size:14px;font-weight:530}
+button:hover{background:#3b3d40}
+button:focus-visible,input:focus-visible{outline:2px solid #e4c490;outline-offset:3px}
+button[aria-pressed=true],#play{color:#17130d;background:#e4c490;border-color:#e4c490}
+#play{min-width:72px}
+.row{align-items:flex-start;gap:clamp(20px,3vw,46px)}
+.left{flex:1;min-width:0}
+#art{display:block;background:#080909;width:100%;aspect-ratio:16/9;font-variant-numeric:tabular-nums}
+.controls{margin-top:18px}
+.track{flex:1;min-width:70px}
+input[type=range]{accent-color:#e4c490;display:block;margin:0;width:100%}
+output{font-variant-numeric:tabular-nums;color:#bdbfbf;font-size:14px}
+aside{flex:0 0 29%;max-width:360px;min-width:260px}
+p{margin:7px 0 15px;color:#cbcccd}
+.eyebrow,#msg{color:#e4c490}
+hr{margin:22px 0;border:0;border-top:1px solid #393a3b}
+.fields{gap:8px;margin-top:9px}
+.fields label{flex:1;font-size:14px;color:#bcbdbe;min-width:0}
+.fields input{font-variant-numeric:tabular-nums;color:#f3f2ef;display:block;width:100%;border-radius:6px;background:#0a0a0a;padding:7px;border:1px solid #404142}
+small{display:block;margin:7px 0 13px}
+#msg{font-size:14px;min-height:20px}
+footer{margin-top:18px;line-height:1.9}
+@media(max-width:900px){.row{display:block}aside{max-width:none;margin-top:22px}.controls{gap:7px;flex-wrap:wrap}output{font-size:12px}button{padding:7px 10px}#play{min-width:58px}}
+@media(max-width:490px){header span{display:none}output{display:block;width:100%;text-align:right}}
